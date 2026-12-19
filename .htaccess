@@ -1,0 +1,14 @@
+# IFM Campus Navigator - Apache rules (XAMPP / shared hosting)
+Options -Indexes
+DirectoryIndex index.php
+
+# Block hidden files (.env, .htaccess, .gitignore) and project notes.
+<FilesMatch "(^\.|\.(md|sql|log|example)$)">
+    Require all denied
+</FilesMatch>
+
+# Block everything inside hidden folders such as .git
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule (^|/)\.(?!well-known(/|$)) - [F]
+</IfModule>

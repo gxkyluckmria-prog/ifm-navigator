@@ -1,0 +1,354 @@
+===== IFM NAVIGATOR AUDIT =====
+
+===== PHP VERSION =====
+PHP 8.3.37 (cli) (built: Nov 18 2026 00:57:04) (ZTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.37, Copyright (c) Zend Technologies
+
+===== PHP FILE CHECK =====
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\about.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\dashboard.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\index - Copy.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\login - Copy.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\login.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\logout - Copy.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\logout.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\map - Copy.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\map.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\register - Copy.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\register.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\search - Copy.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\search.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\dashboard.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\my-timetable.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\profile.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\_activity-list.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\_init.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\assistant\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\calendar\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\cron\send-notifications.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\groups\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\lectures\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\notifications\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\practicals\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\daily.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\document.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\monthly.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\preview.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\upload.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\weekly.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\_view.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\academic-zone\tutorials\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\academic.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\announcements.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\buildings.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\dashboard.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\floors.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\ifmso.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\maps.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\master-timetable.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\products.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\rooms.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\settings.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\setup.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\traders.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\users.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\admin\_init.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\api\buildings.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\api\floors.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\api\map.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\api\navigation.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\api\rooms.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\api\search.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\api\_common.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\bootstrap.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\helpers.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Controllers\AnnouncementController.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Controllers\AuthController.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Controllers\BuildingController.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Controllers\FloorController.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Controllers\FormController.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Controllers\NavigationController.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Controllers\RoomController.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Controllers\TraderController.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Middleware\AdminMiddleware.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Middleware\AuthMiddleware.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Models\Announcement.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Models\Building.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Models\Floor.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Models\MapEdge.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Models\MapNode.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Models\Model.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Models\Product.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Models\Room.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Models\TraderProfile.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Models\User.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Services\AdminSetupService.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Services\NavigationService.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Services\RouteService.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Services\SearchService.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Services\SitePlanService.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\app\Services\UploadService.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\broadcast\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\config\app.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\config\constants.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\config\database.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\database\create_admin.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\database\test_connection.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\ifmso\index.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\includes\footer.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\includes\header.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\includes\navbar.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\includes\sidebar.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\traders\dashboard.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\traders\products.php
+No syntax errors detected in C:\xampp\htdocs\ifm_navigator\traders\register.php
+
+===== DATABASE REFERENCES =====
+
+===== XAMPP REFERENCES =====
+database\create_admin.php:4: *   C:\xampp\php\php.exe database\create_admin.php
+database\test_connection.php:4: *   C:\xampp\php\php.exe database\test_connection.php
+
+===== HTACCESS FILES =====
+C:\xampp\htdocs\ifm_navigator\.htaccess
+C:\xampp\htdocs\ifm_navigator\app\.htaccess
+C:\xampp\htdocs\ifm_navigator\config\.htaccess
+C:\xampp\htdocs\ifm_navigator\database\.htaccess
+C:\xampp\htdocs\ifm_navigator\includes\.htaccess
+C:\xampp\htdocs\ifm_navigator\storage\.htaccess
+C:\xampp\htdocs\ifm_navigator\uploads\.htaccess
+
+===== PROJECT FILES =====
+C:\xampp\htdocs\ifm_navigator\.env
+C:\xampp\htdocs\ifm_navigator\.env.example
+C:\xampp\htdocs\ifm_navigator\.gitignore
+C:\xampp\htdocs\ifm_navigator\.htaccess
+C:\xampp\htdocs\ifm_navigator\about.php
+C:\xampp\htdocs\ifm_navigator\academic-zone
+C:\xampp\htdocs\ifm_navigator\admin
+C:\xampp\htdocs\ifm_navigator\api
+C:\xampp\htdocs\ifm_navigator\app
+C:\xampp\htdocs\ifm_navigator\assets
+C:\xampp\htdocs\ifm_navigator\audit_report.txt
+C:\xampp\htdocs\ifm_navigator\broadcast
+C:\xampp\htdocs\ifm_navigator\config
+C:\xampp\htdocs\ifm_navigator\dashboard.php
+C:\xampp\htdocs\ifm_navigator\database
+C:\xampp\htdocs\ifm_navigator\ifmso
+C:\xampp\htdocs\ifm_navigator\includes
+C:\xampp\htdocs\ifm_navigator\index - Copy.php
+C:\xampp\htdocs\ifm_navigator\index.php
+C:\xampp\htdocs\ifm_navigator\login - Copy.php
+C:\xampp\htdocs\ifm_navigator\login.php
+C:\xampp\htdocs\ifm_navigator\logout - Copy.php
+C:\xampp\htdocs\ifm_navigator\logout.php
+C:\xampp\htdocs\ifm_navigator\map - Copy.php
+C:\xampp\htdocs\ifm_navigator\map.php
+C:\xampp\htdocs\ifm_navigator\README - Copy.md
+C:\xampp\htdocs\ifm_navigator\README.md
+C:\xampp\htdocs\ifm_navigator\register - Copy.php
+C:\xampp\htdocs\ifm_navigator\register.php
+C:\xampp\htdocs\ifm_navigator\search - Copy.php
+C:\xampp\htdocs\ifm_navigator\search.php
+C:\xampp\htdocs\ifm_navigator\storage
+C:\xampp\htdocs\ifm_navigator\traders
+C:\xampp\htdocs\ifm_navigator\uploads
+C:\xampp\htdocs\ifm_navigator\academic-zone\assistant
+C:\xampp\htdocs\ifm_navigator\academic-zone\calendar
+C:\xampp\htdocs\ifm_navigator\academic-zone\cron
+C:\xampp\htdocs\ifm_navigator\academic-zone\dashboard.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\groups
+C:\xampp\htdocs\ifm_navigator\academic-zone\index.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\lectures
+C:\xampp\htdocs\ifm_navigator\academic-zone\my-timetable.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\notifications
+C:\xampp\htdocs\ifm_navigator\academic-zone\practicals
+C:\xampp\htdocs\ifm_navigator\academic-zone\profile.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\timetable
+C:\xampp\htdocs\ifm_navigator\academic-zone\tutorials
+C:\xampp\htdocs\ifm_navigator\academic-zone\_activity-list.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\_init.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\assistant\index.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\calendar\index.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\cron\send-notifications.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\groups\index.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\lectures\index.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\notifications\index.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\practicals\index.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\daily.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\document.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\index.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\monthly.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\preview.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\upload.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\weekly.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\timetable\_view.php
+C:\xampp\htdocs\ifm_navigator\academic-zone\tutorials\index.php
+C:\xampp\htdocs\ifm_navigator\admin\academic.php
+C:\xampp\htdocs\ifm_navigator\admin\announcements.php
+C:\xampp\htdocs\ifm_navigator\admin\buildings.php
+C:\xampp\htdocs\ifm_navigator\admin\dashboard.php
+C:\xampp\htdocs\ifm_navigator\admin\floors.php
+C:\xampp\htdocs\ifm_navigator\admin\ifmso.php
+C:\xampp\htdocs\ifm_navigator\admin\index.php
+C:\xampp\htdocs\ifm_navigator\admin\maps.php
+C:\xampp\htdocs\ifm_navigator\admin\master-timetable.php
+C:\xampp\htdocs\ifm_navigator\admin\products.php
+C:\xampp\htdocs\ifm_navigator\admin\rooms.php
+C:\xampp\htdocs\ifm_navigator\admin\settings.php
+C:\xampp\htdocs\ifm_navigator\admin\setup.php
+C:\xampp\htdocs\ifm_navigator\admin\traders.php
+C:\xampp\htdocs\ifm_navigator\admin\users.php
+C:\xampp\htdocs\ifm_navigator\admin\_init.php
+C:\xampp\htdocs\ifm_navigator\api\buildings.php
+C:\xampp\htdocs\ifm_navigator\api\floors.php
+C:\xampp\htdocs\ifm_navigator\api\map.php
+C:\xampp\htdocs\ifm_navigator\api\navigation.php
+C:\xampp\htdocs\ifm_navigator\api\rooms.php
+C:\xampp\htdocs\ifm_navigator\api\search.php
+C:\xampp\htdocs\ifm_navigator\api\_common.php
+C:\xampp\htdocs\ifm_navigator\app\.htaccess
+C:\xampp\htdocs\ifm_navigator\app\bootstrap.php
+C:\xampp\htdocs\ifm_navigator\app\Controllers
+C:\xampp\htdocs\ifm_navigator\app\helpers.php
+C:\xampp\htdocs\ifm_navigator\app\Middleware
+C:\xampp\htdocs\ifm_navigator\app\Models
+C:\xampp\htdocs\ifm_navigator\app\Services
+C:\xampp\htdocs\ifm_navigator\app\Controllers\AnnouncementController.php
+C:\xampp\htdocs\ifm_navigator\app\Controllers\AuthController.php
+C:\xampp\htdocs\ifm_navigator\app\Controllers\BuildingController.php
+C:\xampp\htdocs\ifm_navigator\app\Controllers\FloorController.php
+C:\xampp\htdocs\ifm_navigator\app\Controllers\FormController.php
+C:\xampp\htdocs\ifm_navigator\app\Controllers\NavigationController.php
+C:\xampp\htdocs\ifm_navigator\app\Controllers\RoomController.php
+C:\xampp\htdocs\ifm_navigator\app\Controllers\TraderController.php
+C:\xampp\htdocs\ifm_navigator\app\Middleware\AdminMiddleware.php
+C:\xampp\htdocs\ifm_navigator\app\Middleware\AuthMiddleware.php
+C:\xampp\htdocs\ifm_navigator\app\Models\Announcement.php
+C:\xampp\htdocs\ifm_navigator\app\Models\Building.php
+C:\xampp\htdocs\ifm_navigator\app\Models\Floor.php
+C:\xampp\htdocs\ifm_navigator\app\Models\MapEdge.php
+C:\xampp\htdocs\ifm_navigator\app\Models\MapNode.php
+C:\xampp\htdocs\ifm_navigator\app\Models\Model.php
+C:\xampp\htdocs\ifm_navigator\app\Models\Product.php
+C:\xampp\htdocs\ifm_navigator\app\Models\Room.php
+C:\xampp\htdocs\ifm_navigator\app\Models\TraderProfile.php
+C:\xampp\htdocs\ifm_navigator\app\Models\User.php
+C:\xampp\htdocs\ifm_navigator\app\Services\AdminSetupService.php
+C:\xampp\htdocs\ifm_navigator\app\Services\NavigationService.php
+C:\xampp\htdocs\ifm_navigator\app\Services\RouteService.php
+C:\xampp\htdocs\ifm_navigator\app\Services\SearchService.php
+C:\xampp\htdocs\ifm_navigator\app\Services\SitePlanService.php
+C:\xampp\htdocs\ifm_navigator\app\Services\UploadService.php
+C:\xampp\htdocs\ifm_navigator\assets\css
+C:\xampp\htdocs\ifm_navigator\assets\images
+C:\xampp\htdocs\ifm_navigator\assets\js
+C:\xampp\htdocs\ifm_navigator\assets\maps
+C:\xampp\htdocs\ifm_navigator\assets\vendor
+C:\xampp\htdocs\ifm_navigator\assets\css\academic-zone.css
+C:\xampp\htdocs\ifm_navigator\assets\css\dashboard.css
+C:\xampp\htdocs\ifm_navigator\assets\css\map.css
+C:\xampp\htdocs\ifm_navigator\assets\css\responsive.css
+C:\xampp\htdocs\ifm_navigator\assets\css\style.css
+C:\xampp\htdocs\ifm_navigator\assets\images\buildings
+C:\xampp\htdocs\ifm_navigator\assets\images\ifm.png
+C:\xampp\htdocs\ifm_navigator\assets\images\buildings\.gitkeep
+C:\xampp\htdocs\ifm_navigator\assets\js\app.js
+C:\xampp\htdocs\ifm_navigator\assets\js\map.js
+C:\xampp\htdocs\ifm_navigator\assets\js\navigation.js
+C:\xampp\htdocs\ifm_navigator\assets\js\search.js
+C:\xampp\htdocs\ifm_navigator\assets\js\timetable-alarm.js
+C:\xampp\htdocs\ifm_navigator\assets\maps\block-a
+C:\xampp\htdocs\ifm_navigator\assets\maps\block-d
+C:\xampp\htdocs\ifm_navigator\assets\maps\block-e
+C:\xampp\htdocs\ifm_navigator\assets\maps\block-f
+C:\xampp\htdocs\ifm_navigator\assets\maps\block-a\.gitkeep
+C:\xampp\htdocs\ifm_navigator\assets\maps\block-d\.gitkeep
+C:\xampp\htdocs\ifm_navigator\assets\maps\block-e\.gitkeep
+C:\xampp\htdocs\ifm_navigator\assets\maps\block-f\.gitkeep
+C:\xampp\htdocs\ifm_navigator\assets\vendor\bootstrap
+C:\xampp\htdocs\ifm_navigator\assets\vendor\bootstrap-icons
+C:\xampp\htdocs\ifm_navigator\assets\vendor\bootstrap\bootstrap.bundle.min.js
+C:\xampp\htdocs\ifm_navigator\assets\vendor\bootstrap\bootstrap.min.css
+C:\xampp\htdocs\ifm_navigator\assets\vendor\bootstrap\LICENSE
+C:\xampp\htdocs\ifm_navigator\assets\vendor\bootstrap-icons\bootstrap-icons.min.css
+C:\xampp\htdocs\ifm_navigator\assets\vendor\bootstrap-icons\fonts
+C:\xampp\htdocs\ifm_navigator\assets\vendor\bootstrap-icons\LICENSE
+C:\xampp\htdocs\ifm_navigator\assets\vendor\bootstrap-icons\fonts\bootstrap-icons.woff
+C:\xampp\htdocs\ifm_navigator\assets\vendor\bootstrap-icons\fonts\bootstrap-icons.woff2
+C:\xampp\htdocs\ifm_navigator\broadcast\index.php
+C:\xampp\htdocs\ifm_navigator\config\.htaccess
+C:\xampp\htdocs\ifm_navigator\config\app.php
+C:\xampp\htdocs\ifm_navigator\config\constants.php
+C:\xampp\htdocs\ifm_navigator\config\database.php
+C:\xampp\htdocs\ifm_navigator\database\.htaccess
+C:\xampp\htdocs\ifm_navigator\database\create_admin.php
+C:\xampp\htdocs\ifm_navigator\database\migrations
+C:\xampp\htdocs\ifm_navigator\database\schema.sql
+C:\xampp\htdocs\ifm_navigator\database\seed.sql
+C:\xampp\htdocs\ifm_navigator\database\test_connection.php
+C:\xampp\htdocs\ifm_navigator\database\migrations\001_traders.sql
+C:\xampp\htdocs\ifm_navigator\database\migrations\002_official_announcements.sql
+C:\xampp\htdocs\ifm_navigator\database\migrations\003_academic_zone.sql
+C:\xampp\htdocs\ifm_navigator\database\migrations\004_ifm_locations.sql
+C:\xampp\htdocs\ifm_navigator\database\migrations\005_ifm_master_timetable.sql
+C:\xampp\htdocs\ifm_navigator\database\migrations\006_ifmso.sql
+C:\xampp\htdocs\ifm_navigator\database\migrations\007_user_profiles.sql
+C:\xampp\htdocs\ifm_navigator\ifmso\index.php
+C:\xampp\htdocs\ifm_navigator\includes\.htaccess
+C:\xampp\htdocs\ifm_navigator\includes\footer.php
+C:\xampp\htdocs\ifm_navigator\includes\header.php
+C:\xampp\htdocs\ifm_navigator\includes\navbar.php
+C:\xampp\htdocs\ifm_navigator\includes\sidebar.php
+C:\xampp\htdocs\ifm_navigator\storage\.htaccess
+C:\xampp\htdocs\ifm_navigator\storage\academic-timetables
+C:\xampp\htdocs\ifm_navigator\storage\logs
+C:\xampp\htdocs\ifm_navigator\storage\site_plan.json
+C:\xampp\htdocs\ifm_navigator\storage\throttle
+C:\xampp\htdocs\ifm_navigator\storage\academic-timetables\1e9682d9affe27033b1153b904119fa2b390f2c8.pdf
+C:\xampp\htdocs\ifm_navigator\storage\academic-timetables\267fe575154c4ea65752e4019f87bad2bbb1e97e.jpg
+C:\xampp\htdocs\ifm_navigator\storage\academic-timetables\7a543ee1687cdd62cebee7cb53ad471f9d23fe68.pdf
+C:\xampp\htdocs\ifm_navigator\storage\academic-timetables\c92438c575b700301adc67ef8178406139d949ac.pdf
+C:\xampp\htdocs\ifm_navigator\storage\logs\.gitkeep
+C:\xampp\htdocs\ifm_navigator\storage\logs\app.log
+C:\xampp\htdocs\ifm_navigator\storage\throttle\.gitkeep
+C:\xampp\htdocs\ifm_navigator\storage\throttle\03be246d8d47fc91c98902dc1c702a9f307c618c467fcff396fcda8589749199.json
+C:\xampp\htdocs\ifm_navigator\storage\throttle\2530bce6687f57fa0191b2e8c0522ec130b8b575c35794b2e439543df823466a.json
+C:\xampp\htdocs\ifm_navigator\storage\throttle\649a0adf3939a4a51fe6396525f977c17dc093365f2a152396e0bd4a28b19687.json
+C:\xampp\htdocs\ifm_navigator\storage\throttle\a4c22844670b8807042a3d44cb3673ce980d1d5353ce6048b37b970c152eb50e.json
+C:\xampp\htdocs\ifm_navigator\storage\throttle\d443c181866163143d3e4d739e9fee36bc0de5e0f3e58804686750e51b7e4c79.json
+C:\xampp\htdocs\ifm_navigator\traders\dashboard.php
+C:\xampp\htdocs\ifm_navigator\traders\products.php
+C:\xampp\htdocs\ifm_navigator\traders\register.php
+C:\xampp\htdocs\ifm_navigator\uploads\.htaccess
+C:\xampp\htdocs\ifm_navigator\uploads\announcements
+C:\xampp\htdocs\ifm_navigator\uploads\building-images
+C:\xampp\htdocs\ifm_navigator\uploads\floorplans
+C:\xampp\htdocs\ifm_navigator\uploads\product-images
+C:\xampp\htdocs\ifm_navigator\uploads\profile-images
+C:\xampp\htdocs\ifm_navigator\uploads\site-plan
+C:\xampp\htdocs\ifm_navigator\uploads\trader-profiles
+C:\xampp\htdocs\ifm_navigator\uploads\announcements\902d14c5deff40144e1ac4abcc845011.png
+C:\xampp\htdocs\ifm_navigator\uploads\building-images\.gitkeep
+C:\xampp\htdocs\ifm_navigator\uploads\floorplans\.gitkeep
+C:\xampp\htdocs\ifm_navigator\uploads\floorplans\d59feeb82493a96791b716a37fb20f04.png
+C:\xampp\htdocs\ifm_navigator\uploads\product-images\.gitkeep
+C:\xampp\htdocs\ifm_navigator\uploads\product-images\18c00c2e4a8b72aa2b6a6a0b5cced6b2.jpg
+C:\xampp\htdocs\ifm_navigator\uploads\product-images\d5bcf5245a5208c58ba02302dbf6c48e.jpg
+C:\xampp\htdocs\ifm_navigator\uploads\product-images\efb5d0e8e261e6463e26c005ff3305b3.png
+C:\xampp\htdocs\ifm_navigator\uploads\profile-images\05bcee41bf2ab5bd48124ad93c70a2d0.webp
+C:\xampp\htdocs\ifm_navigator\uploads\profile-images\239ed02a9e5cff5311f20296ff070c2d.webp
+C:\xampp\htdocs\ifm_navigator\uploads\profile-images\69bd170713d39a5b651828b55153e512.webp
+C:\xampp\htdocs\ifm_navigator\uploads\profile-images\840e25db8d64fa89f1e5a888ad289e63.webp
+C:\xampp\htdocs\ifm_navigator\uploads\profile-images\a90b536df84347b3f2852f31d96f7b7b.webp
+C:\xampp\htdocs\ifm_navigator\uploads\site-plan\.gitkeep
+C:\xampp\htdocs\ifm_navigator\uploads\site-plan\2cbafe75f4c14c39bc0d4386f41d918a.png
+C:\xampp\htdocs\ifm_navigator\uploads\trader-profiles\.gitkeep
+C:\xampp\htdocs\ifm_navigator\uploads\trader-profiles\a5b5ac99b90d63f9dc884a494fe1d5cd.jpg
+C:\xampp\htdocs\ifm_navigator\uploads\trader-profiles\b50cfec2493b79fd84f412cb49e30c44.jpg
+C:\xampp\htdocs\ifm_navigator\uploads\trader-profiles\f2ba9f7b643574138d686f2db2561336.png
